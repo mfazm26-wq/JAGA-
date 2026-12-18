@@ -1,0 +1,19 @@
+
+{
+  "name": "JAGA Premium - Jaga Aib, Jaga Kehormatan",
+  "short_name": "JAGA",
+  "description": "Aplikasi edukasi menjaga privasi dan kehormatan sesama.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f0",
+  "theme_color": "#123d32",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

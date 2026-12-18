@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123d32">
+  <meta name="description" content="JAGA Premium - Edukasi menjaga aib dan kehormatan sesama.">
+  <title>JAGA Premium</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a href="#beranda" class="brand">
+      <span class="brand-icon">✓</span>
+      <span>JAGA<small>Jaga Aib, Jaga Kehormatan</small></span>
+    </a>
+    <button id="themeButton" class="theme-button" type="button" aria-label="Ganti tema">◐</button>
+  </header>
+
+  <main class="container">
+
+    <!-- BERANDA -->
+    <section class="page active" id="beranda">
+      <div class="hero">
+        <span class="eyebrow">DIGITAL WELLBEING</span>
+        <h1>Saring sebelum sharing.</h1>
+        <p>Bangun kebiasaan bermedia sosial yang bijak dengan menjaga privasi dan kehormatan sesama.</p>
+        <a href="#cek" class="primary-button gold-button">Mulai sekarang →</a>
+        <div class="hero-mark">J</div>
+      </div>
+
+      <div class="stats">
+        <article class="stat-card">
+          <span>⭐ Total poin</span>
+          <strong id="totalPoints">0</strong>
+          <small>Poin aktivitas JAGA</small>
+        </article>
+        <article class="stat-card">
+          <span>🏅 Lencana</span>
+          <strong id="badgeCount">0</strong>
+          <small>Pencapaian terbuka</small>
+        </article>
+      </div>
+
+      <div class="section-heading">
+        <span class="eyebrow">JELAJAHI APLIKASI</span>
+        <h2>Ruang kebaikan</h2>
+      </div>
+
+      <div class="feature-grid">
+        <a href="#cek" class="feature-card">
+          <span>🛡️</span><b>Cek Sebelum Posting</b>
+          <small>Periksa sebelum membagikan.</small>
+        </a>
+        <a href="#tabayyun" class="feature-card">
+          <span>🔎</span><b>Panduan Tabayyun</b>
+          <small>Periksa informasi dengan bijak.</small>
+        </a>
+        <a href="#komentar" class="feature-card">
+          <span>💬</span><b>Komentar Santun</b>
+          <small>Ubah kalimat menjadi lebih baik.</small>
+        </a>
+        <a href="#tantangan" class="feature-card">
+          <span>📅</span><b>Tantangan 7 Hari</b>
+          <small>Bangun kebiasaan positif.</small>
+        </a>
+        <a href="#pencapaian" class="feature-card">
+          <span>🏆</span><b>Pencapaian</b>
+          <small>Lihat poin dan lencana.</small>
+        </a>
+        <a href="#panduan" class="feature-card">
+          <span>🤝</span><b>Panduan Tindakan</b>
+          <small>Hadapi penyebaran aib.</small>
+        </a>
+      </div>
+
+      <article class="reminder">
+        <span class="eyebrow">PENGINGAT ISLAMI</span>
+        <h3>Periksa informasi sebelum menyebarkannya.</h3>
+        <p>QS. Al-Hujurat ayat 6 mengajarkan pentingnya tabayyun atau memeriksa kebenaran berita.</p>
+      </article>
+    </section>
+
+    <!-- CEK POSTING -->
+    <section class="page" id="cek">
+      <div class="page-heading">
+        <span class="eyebrow">FITUR 01</span>
+        <h1>Cek Sebelum Posting</h1>
+        <p>Periksa konten sebelum dibagikan kepada orang lain.</p>
+      </div>
+
+      <div class="panel">
+        <label for="contentType">Jenis konten</label>
+        <select id="contentType">
+          <option value="">Pilih jenis konten</option>
+          <option>Foto atau video</option>
+          <option>Screenshot percakapan</option>
+          <option>Informasi tentang seseorang</option>
+          <option>Unggahan atau komentar</option>
+        </select>
+
+        <h3>Daftar pemeriksaan</h3>
+        <div id="postingChecks" class="check-list">
+          <label><input type="checkbox"> Saya memiliki izin untuk membagikan konten ini.</label>
+          <label><input type="checkbox"> Konten ini tidak membuka privasi orang lain.</label>
+          <label><input type="checkbox"> Konten ini tidak mempermalukan orang lain.</label>
+          <label><input type="checkbox"> Informasi yang saya bagikan sudah diperiksa.</label>
+          <label><input type="checkbox"> Saya siap bertanggung jawab atas unggahan ini.</label>
+        </div>
+
+        <button type="button" id="checkPosting" class="primary-button full">Periksa konten</button>
+        <div id="postingResult" class="result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- TABAYYUN -->
+    <section class="page" id="tabayyun">
+      <div class="page-heading">
+        <span class="eyebrow">FITUR 02</span>
+        <h1>Panduan Tabayyun</h1>
+        <p>Jangan terburu-buru mempercayai atau menyebarkan informasi.</p>
+      </div>
+
+      <div class="panel">
+        <h3>Periksa informasi berikut</h3>
+        <div id="tabayyunChecks" class="check-list">
+          <label><input type="checkbox"> Saya mengetahui sumber informasi.</label>
+          <label><input type="checkbox"> Saya memeriksa bukti yang tersedia.</label>
+          <label><input type="checkbox"> Saya membaca informasi secara utuh.</label>
+          <label><input type="checkbox"> Saya membandingkan dengan sumber tepercaya.</label>
+          <label><input type="checkbox"> Saya mempertimbangkan dampaknya kepada orang lain.</label>
+        </div>
+
+        <button type="button" id="checkTabayyun" class="primary-button full">Lihat panduan</button>
+        <div id="tabayyunResult" class="result" aria-live="polite"></div>
+        <p class="note">Panduan ini membantu refleksi, bukan alat verifikasi fakta otomatis.</p>
+      </div>
+    </section>
+
+    <!-- KOMENTAR -->
+    <section class="page" id="komentar">
+      <div class="page-heading">
+        <span class="eyebrow">FITUR 03</span>
+        <h1>Ubah Komentar Menjadi Lebih Baik</h1>
+        <p>Belajar menyampaikan pendapat tanpa merendahkan orang lain.</p>
+      </div>
+
+      <div class="panel">
+        <label for="commentChoice">Pilih contoh komentar</label>
+        <select id="commentChoice">
+          <option value="">Pilih komentar</option>
+          <option value="1">Kamu memang tidak pernah bisa melakukan apa pun dengan benar.</option>
+          <option value="2">Urus saja kehidupanmu sendiri!</option>
+          <option value="3">Semua orang harus tahu keburukanmu.</option>
+        </select>
+
+        <button type="button" id="rewriteComment" class="primary-button full">Lihat alternatif</button>
+        <div id="commentResult" class="result" aria-live="polite"></div>
+
+        <div class="divider"></div>
+
+        <label for="ownComment">Periksa kalimat sendiri</label>
+        <textarea id="ownComment" rows="4" placeholder="Tuliskan kalimat yang ingin diperiksa..."></textarea>
+
+        <button type="button" id="reviewComment" class="secondary-button full">Periksa kalimat</button>
+        <div id="ownCommentResult" class="result" aria-live="polite"></div>
+        <p class="note">Pemeriksaan ini memberikan pengingat umum, bukan analisis otomatis seluruh makna kalimat.</p>
+      </div>
+    </section>
+
+    <!-- TANTANGAN -->
+    <section class="page" id="tantangan">
+      <div class="page-heading">
+        <span class="eyebrow">FITUR 04</span>
+        <h1>Tantangan 7 Hari</h1>
+        <p>Selesaikan satu kebiasaan positif setiap hari.</p>
+      </div>
+
+      <div class="panel">
+        <div class="progress-info">
+          <b>Progres tantangan</b>
+          <strong id="challengeProgress">0/7 hari</strong>
+        </div>
+        <div class="progress-track">
+          <div id="progressBar"></div>
+        </div>
+        <div id="challengeList" class="challenge-list"></div>
+        <p class="note">Tandai kegiatan setelah benar-benar kamu lakukan. Poin diberikan satu kali untuk setiap misi.</p>
+      </div>
+    </section>
+
+    <!-- PENCAPAIAN -->
+    <section class="page" id="pencapaian">
+      <div class="page-heading">
+        <span class="eyebrow">FITUR 05</span>
+        <h1>Pencapaian Positif</h1>
+        <p>Apresiasi untuk aktivitas edukasi yang telah diselesaikan.</p>
+      </div>
+
+      <div class="panel achievement-summary">
+        <span>⭐</span>
+        <h2 id="achievementPoints">0 poin</h2>
+        <p>Total poin aktivitas JAGA</p>
+      </div>
+
+      <div id="badgeList" class="badge-grid"></div>
+      <p class="note">Poin dan lencana hanya menunjukkan aktivitas di aplikasi, bukan ukuran keimanan seseorang.</p>
+    </section>
+
+    <!-- PANDUAN TINDAKAN -->
+    <section class="page" id="panduan">
+      <div class="page-heading">
+        <span class="eyebrow">FITUR 06</span>
+        <h1>Panduan Menghadapi Penyebaran Aib</h1>
+        <p>Langkah bijak ketika menemukan konten yang mempermalukan seseorang.</p>
+      </div>
+
+      <div class="panel guide-list">
+        <article><span>01</span><div><h3>Jangan ikut menyebarkan</h3><p>Hindari meneruskan screenshot, foto, video, atau informasi pribadi.</p></div></article>
+        <article><span>02</span><div><h3>Jaga privasi</h3><p>Jangan menambahkan identitas atau informasi pribadi lainnya.</p></div></article>
+        <article><span>03</span><div><h3>Gunakan fitur pelaporan</h3><p>Laporkan konten melalui fitur resmi platform media sosial.</p></div></article>
+        <article><span>04</span><div><h3>Dukung orang yang terdampak</h3><p>Berikan dukungan secara pribadi dan jangan menyalahkan korban.</p></div></article>
+        <article><span>05</span><div><h3>Cari bantuan tepercaya</h3><p>Jika terdapat ancaman atau risiko keselamatan, mintalah bantuan orang dewasa tepercaya.</p></div></article>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="page" id="tentang">
+      <div class="page-heading">
+        <span class="eyebrow">TENTANG APLIKASI</span>
+        <h1>Mengenal JAGA</h1>
+      </div>
+
+      <div class="panel">
+        <div class="about-logo">✓</div>
+        <h2>JAGA</h2>
+        <p>JAGA merupakan aplikasi edukasi yang mengajak masyarakat untuk lebih bijak menggunakan media sosial dengan menjaga aib, privasi, dan kehormatan sesama.</p>
+        <h3>Landasan edukasi</h3>
+        <ul>
+          <li>QS. Al-Hujurat ayat 6 tentang tabayyun.</li>
+          <li>QS. Al-Hujurat ayat 12 tentang larangan ghibah dan prasangka buruk.</li>
+          <li>Fatwa MUI Nomor 24 Tahun 2017 tentang Hukum dan Pedoman Bermuamalah Melalui Media Sosial.</li>
+        </ul>
+        <p class="note">JAGA adalah media edukasi, bukan alat penetapan hukum agama atau layanan pengaduan resmi.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="bottom-nav">
+    <a href="#beranda" class="nav-link active"><span>⌂</span>Beranda</a>
+    <a href="#cek" class="nav-link"><span>✓</span>Periksa</a>
+    <a href="#tantangan" class="nav-link"><span>▦</span>Tantangan</a>
+    <a href="#pencapaian" class="nav-link"><span>♛</span>Pencapaian</a>
+    <a href="#tentang" class="nav-link"><span>ⓘ</span>Tentang</a>
+  </nav>
+</body>
+</html>
